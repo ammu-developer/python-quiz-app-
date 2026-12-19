@@ -30,4 +30,4 @@ Beginner Python Mini Project.
 
 Author
 
-Shailaja Chakali
+Shylaja Chakali
